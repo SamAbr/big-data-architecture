@@ -1,0 +1,7 @@
+streamlit
+pandas
+pyarrow
+fastparquet
+matplotlib
+plotly
+pydeck

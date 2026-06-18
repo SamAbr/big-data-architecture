@@ -1,0 +1,2 @@
+v1
+{"path":"hdfs://localhost:9000/openaq/parquet/part-00000-8e938a8d-6fd9-4de5-9fd4-b02de9e1d47d-c000.snappy.parquet","size":933,"isDir":false,"modificationTime":1781803729288,"blockReplication":3,"blockSize":134217728,"action":"add"}

@@ -1,0 +1,7 @@
+v1
+{"path":"hdfs://localhost:9000/openaq/parquet/part-00000-36bf6a7e-125d-4b85-917b-e3d40e3a5d74-c000.snappy.parquet","size":933,"isDir":false,"modificationTime":1781803859538,"blockReplication":3,"blockSize":134217728,"action":"add"}
+{"path":"hdfs://localhost:9000/openaq/parquet/part-00063-ecc5ab8c-2923-4d34-aafe-f669c28ee9b2-c000.snappy.parquet","size":2444,"isDir":false,"modificationTime":1781803861298,"blockReplication":3,"blockSize":134217728,"action":"add"}
+{"path":"hdfs://localhost:9000/openaq/parquet/part-00114-75187707-dcd0-425a-b012-a77336d60469-c000.snappy.parquet","size":2493,"isDir":false,"modificationTime":1781803863328,"blockReplication":3,"blockSize":134217728,"action":"add"}
+{"path":"hdfs://localhost:9000/openaq/parquet/part-00126-7b920aea-5358-4cfd-a768-2e2a57d085ca-c000.snappy.parquet","size":2430,"isDir":false,"modificationTime":1781803863547,"blockReplication":3,"blockSize":134217728,"action":"add"}
+{"path":"hdfs://localhost:9000/openaq/parquet/part-00165-0fd035ab-64a2-419f-a048-d7635d422358-c000.snappy.parquet","size":2437,"isDir":false,"modificationTime":1781803865454,"blockReplication":3,"blockSize":134217728,"action":"add"}
+{"path":"hdfs://localhost:9000/openaq/parquet/part-00171-f48ec373-9962-458e-aea1-366c98a0d223-c000.snappy.parquet","size":2437,"isDir":false,"modificationTime":1781803865157,"blockReplication":3,"blockSize":134217728,"action":"add"}
